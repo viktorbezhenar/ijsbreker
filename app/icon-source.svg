@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="28%" cy="18%" r="95%">
+      <stop offset="0" stop-color="#3E649C"/>
+      <stop offset="1" stop-color="#223D66"/>
+    </radialGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0A1424" flood-opacity=".38"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- back card -->
+  <g transform="rotate(-10 256 262)" filter="url(#sh)">
+    <rect x="148" y="116" width="216" height="292" rx="22" fill="#E4DAC2"/>
+  </g>
+
+  <!-- front card -->
+  <g transform="rotate(5 256 262)" filter="url(#sh)">
+    <rect x="148" y="116" width="216" height="292" rx="22" fill="#FBF7EB"/>
+    <rect x="160" y="128" width="192" height="268" rx="14" fill="none" stroke="#E4DAC2" stroke-width="3"/>
+    <rect x="166" y="134" width="180" height="256" rx="10" fill="none" stroke="#E4DAC2" stroke-width="2" opacity=".6"/>
+
+    <!-- IJ monogram -->
+    <g fill="#2E4E7E" transform="translate(14 -14)">
+      <!-- I -->
+      <rect x="194" y="200" width="22" height="120"/>
+      <rect x="180" y="196" width="50" height="10" rx="2"/>
+      <rect x="180" y="314" width="50" height="10" rx="2"/>
+      <!-- J -->
+      <rect x="258" y="196" width="50" height="10" rx="2"/>
+      <path d="M272 200 H294 V312 C294 342 274 358 246 358 L246 338 C262 338 272 330 272 312 Z"/>
+      <circle cx="250" cy="346" r="13"/>
+    </g>
+
+    <!-- gilt rule -->
+    <rect x="232" y="362" width="48" height="4" rx="2" fill="#B9892F"/>
+  </g>
+</svg>

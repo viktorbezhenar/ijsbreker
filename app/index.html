@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>IJsbreker</title>
+<meta name="description" content="A pocket deck of conversation openers. Fully offline, no tracking.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="IJsbreker">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-180.png">
+<meta name="theme-color" content="#F1EAD9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17150F" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<div id="home" class="screen">
+  <div class="masthead">
+    <div class="wordmark serif"><span class="ij">IJ</span>sbreker</div>
+    <p class="tagline">A pocket deck of openers &amp; questions. Swipe one before you walk in.</p>
+  </div>
+  <button class="quick" id="quickbtn">
+    <span>Quick one<small>Random card, any deck — for panic moments</small></span>
+    <span class="arr">→</span>
+  </button>
+  <div class="sectlabel">Decks</div>
+  <div class="decklist" id="decklist"></div>
+  <p class="credit">Original questions, written in the spirit of Carnegie, Debra Fine, Leil Lowndes, Kalina Silverman, the Aron closeness study, Celeste Headlee, Kate Murphy &amp; David Brooks. Runs fully offline. Nothing tracked, ever.</p>
+</div>
+
+<div id="deckview" class="screen hidden">
+  <div class="topbar">
+    <button class="iconbtn" id="backbtn" aria-label="Back">←</button>
+    <div class="topmeta">
+      <div class="topname" id="topname"></div>
+      <div class="topcount" id="topcount"></div>
+    </div>
+    <button class="iconbtn" id="shufflebtn" aria-label="Reshuffle">⤨</button>
+  </div>
+  <div class="stage" id="stage"></div>
+  <div class="controls">
+    <button class="ctl" id="undobtn" aria-label="Previous card">↶</button>
+    <button class="ctl fav" id="favbtn" aria-label="Save to favourites">♥</button>
+    <button class="ctl" id="nextbtn" aria-label="Next card">→</button>
+  </div>
+  <div class="hint"><span class="touch-hint">swipe the card, or use the arrows</span><span class="key-hint"><kbd>←</kbd> back &nbsp; <kbd>→</kbd> or <kbd>space</kbd> next &nbsp; <kbd>F</kbd> save &nbsp; <kbd>R</kbd> reshuffle &nbsp; <kbd>esc</kbd> decks</span></div>
+  <div class="toast" id="toast"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
